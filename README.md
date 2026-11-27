@@ -22,7 +22,9 @@ A fallen prince is given an unexpected second chance — but changing the past m
 
 ### Official Teaser
 
-https://github.com/user-attachments/assets/a111b1bd-72df-4a41-8c55-972d7d64682b
+
+https://github.com/user-attachments/assets/94de9b14-dec2-4030-aac4-60efb0ad9a91
+
 
 **Engine:** Godot  
 **Genre:** Dark Fantasy / RPG  
